@@ -1,1 +1,1 @@
-Welcome to the mouse-danmu wiki!
+欢迎打开鼠鼠弹幕Wiki
